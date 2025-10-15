@@ -1,0 +1,14 @@
+package org.zhb.test.NSP;
+
+
+import org.zhb.test.pojo.TokenNode;
+import lombok.SneakyThrows;
+
+import java.io.IOException;
+import java.security.NoSuchAlgorithmException;
+import java.util.ArrayList;
+
+public interface EncNavigation {
+    @SneakyThrows
+    void SecureNavigation(ArrayList<TokenNode> res, TokenNode Is, TokenNode Id, TokenNode[] list/*, ArrayList<TokenNode> ALL*/)throws NoSuchAlgorithmException, IOException;
+}
